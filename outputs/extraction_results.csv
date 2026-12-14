@@ -1,0 +1,301 @@
+ticket_id,accepted,attempts,failure_reason,reasoning,customer_name,product,issue_type,urgency,refund_requested,amount_inr
+T0001,True,1,,The customer reports an issue of type billing with urgency normal.,,,billing,normal,True,800.0
+T0002,True,1,,The customer reports an issue of type billing with urgency urgent.,,,billing,urgent,True,650.0
+T0003,True,2,,The customer reports an issue of type technical with urgency urgent.,Ravi Joshi,router,technical,urgent,False,
+T0004,True,1,,The customer reports an issue of type other with urgency low.,,,other,low,False,
+T0005,True,2,,The customer reports an issue of type technical with urgency normal.,,router,technical,normal,False,
+T0006,True,1,,The customer reports an issue of type technical with urgency normal.,Divya Iyer,roaming pack,technical,normal,False,1000.0
+T0007,True,2,,The customer reports an issue of type technical with urgency normal.,,router,technical,normal,False,
+T0008,True,1,,The customer reports an issue of type other with urgency low.,,,other,low,False,
+T0009,True,1,,The customer reports an issue of type technical with urgency normal.,Arjun Patel,roaming pack,technical,normal,False,
+T0010,True,1,,The customer reports an issue of type billing with urgency urgent.,,,billing,urgent,True,600.0
+T0011,True,2,,The customer reports an issue of type technical with urgency normal.,Asha Iyer,router,technical,normal,False,
+T0012,True,1,,The customer reports an issue of type billing with urgency urgent.,,,billing,urgent,False,350.0
+T0013,False,3,Response is not valid JSON,,,,,,,
+T0014,True,1,,The customer reports an issue of type technical with urgency normal.,,router,technical,normal,False,
+T0015,True,1,,The customer reports an issue of type technical with urgency normal.,Deepak Das,router,technical,normal,False,
+T0016,True,1,,The customer reports an issue of type technical with urgency normal.,Vikram Das,router,technical,normal,False,
+T0017,True,1,,The customer reports an issue of type billing with urgency urgent.,,,billing,urgent,False,300.0
+T0018,True,1,,The customer reports an issue of type billing with urgency normal.,Neha Singh,,billing,normal,True,750.0
+T0019,True,1,,The customer reports an issue of type billing with urgency normal.,Arjun Mehta,,billing,normal,True,800.0
+T0020,True,1,,The customer reports an issue of type billing with urgency normal.,Kavya Khan,,billing,normal,True,550.0
+T0021,True,1,,The customer reports an issue of type technical with urgency normal.,Arjun Mehta,roaming pack,technical,normal,False,600.0
+T0022,True,2,,The customer reports an issue of type billing with urgency urgent.,Ravi Joshi,,billing,urgent,False,100.0
+T0023,True,2,,The customer reports an issue of type technical with urgency normal.,,SIM,technical,normal,False,
+T0024,True,1,,The customer reports an issue of type cancellation with urgency normal.,,,cancellation,normal,False,
+T0025,True,1,,The customer reports an issue of type billing with urgency urgent.,Arjun Rao,,billing,urgent,False,850.0
+T0026,True,1,,The customer reports an issue of type billing with urgency normal.,Deepak Reddy,,billing,normal,True,300.0
+T0027,True,1,,The customer reports an issue of type other with urgency normal.,Priya Sharma,,other,normal,False,
+T0028,True,1,,The customer reports an issue of type billing with urgency urgent.,,,billing,urgent,False,700.0
+T0029,True,1,,The customer reports an issue of type technical with urgency normal.,,roaming pack,technical,normal,False,100.0
+T0030,True,2,,The customer reports an issue of type technical with urgency normal.,,SIM,technical,normal,False,
+T0031,True,1,,The customer reports an issue of type other with urgency low.,,,other,low,False,
+T0032,True,1,,The customer reports an issue of type other with urgency low.,Divya Das,,other,low,False,
+T0033,True,2,,The customer reports an issue of type technical with urgency urgent.,Sanjay Mehta,router,technical,urgent,False,
+T0034,True,1,,The customer reports an issue of type other with urgency normal.,,,other,normal,False,
+T0035,True,1,,The customer reports an issue of type technical with urgency normal.,Ravi Rao,roaming pack,technical,normal,False,150.0
+T0036,True,1,,The customer reports an issue of type billing with urgency urgent.,Rahul Gupta,,billing,urgent,True,1000.0
+T0037,True,1,,The customer reports an issue of type billing with urgency urgent.,,,billing,urgent,False,700.0
+T0038,True,1,,The customer reports an issue of type technical with urgency normal.,,roaming pack,technical,normal,False,
+T0039,True,2,,The customer reports an issue of type technical with urgency urgent.,Meera Gupta,router,technical,urgent,False,
+T0040,True,2,,The customer reports an issue of type other with urgency low.,,,other,low,False,
+T0041,True,1,,The customer reports an issue of type technical with urgency normal.,,router,technical,normal,False,
+T0042,True,1,,The customer reports an issue of type other with urgency low.,,,other,low,False,
+T0043,True,2,,The customer reports an issue of type technical with urgency normal.,,SIM,technical,normal,False,
+T0044,True,1,,The customer reports an issue of type billing with urgency normal.,Farhan Khan,,billing,normal,True,600.0
+T0045,True,1,,The customer reports an issue of type billing with urgency urgent.,,,billing,urgent,False,800.0
+T0046,True,1,,The customer reports an issue of type billing with urgency urgent.,,,billing,urgent,False,100.0
+T0047,True,1,,The customer reports an issue of type technical with urgency urgent.,Ritu Joshi,router,technical,urgent,False,
+T0048,True,1,,The customer reports an issue of type technical with urgency urgent.,Priya Sharma,router,technical,urgent,False,
+T0049,True,1,,The customer reports an issue of type technical with urgency urgent.,,roaming pack,technical,urgent,False,600.0
+T0050,True,1,,The customer reports an issue of type technical with urgency normal.,,roaming pack,technical,normal,False,
+T0051,True,1,,The customer reports an issue of type technical with urgency urgent.,,roaming pack,technical,urgent,False,200.0
+T0052,True,1,,The customer reports an issue of type billing with urgency urgent.,Karan Khan,,billing,urgent,True,1000.0
+T0053,True,2,,The customer reports an issue of type technical with urgency normal.,Ritu Patel,router,technical,normal,False,
+T0054,False,3,Response is not valid JSON,,,,,,,
+T0055,True,1,,The customer reports an issue of type billing with urgency normal.,,,billing,normal,True,650.0
+T0056,True,2,,The customer reports an issue of type billing with urgency normal.,Vikram Das,,billing,normal,True,650.0
+T0057,True,1,,The customer reports an issue of type technical with urgency normal.,Arjun Patel,router,technical,normal,False,
+T0058,True,1,,The customer reports an issue of type technical with urgency normal.,Kavya Singh,SIM,technical,normal,False,
+T0059,True,1,,The customer reports an issue of type technical with urgency normal.,,SIM,technical,normal,False,
+T0060,True,1,,The customer reports an issue of type other with urgency normal.,Vikram Patel,,other,normal,False,
+T0061,True,1,,The customer reports an issue of type technical with urgency urgent.,Ravi Gupta,roaming pack,technical,urgent,False,250.0
+T0062,True,1,,The customer reports an issue of type other with urgency normal.,Divya Sharma,,other,normal,False,
+T0063,True,2,,The customer reports an issue of type technical with urgency urgent.,Vikram Rao,router,technical,urgent,False,
+T0064,True,1,,The customer reports an issue of type cancellation with urgency normal.,,fibre,cancellation,normal,False,
+T0065,True,1,,The customer reports an issue of type technical with urgency urgent.,Anita Iyer,router,technical,urgent,False,
+T0066,True,1,,The customer reports an issue of type billing with urgency urgent.,Karan Joshi,,billing,urgent,False,950.0
+T0067,True,1,,The customer reports an issue of type billing with urgency urgent.,Kavya Das,,billing,urgent,True,100.0
+T0068,True,1,,The customer reports an issue of type billing with urgency urgent.,Deepak Rao,,billing,urgent,True,500.0
+T0069,True,2,,The customer reports an issue of type billing with urgency urgent.,Meera Sharma,,billing,urgent,True,400.0
+T0070,True,1,,The customer reports an issue of type billing with urgency urgent.,Sanjay Sharma,,billing,urgent,False,100.0
+T0071,True,1,,The customer reports an issue of type technical with urgency normal.,,SIM,technical,normal,False,
+T0072,True,1,,The customer reports an issue of type other with urgency low.,Arjun Khan,,other,low,False,
+T0073,True,2,,The customer reports an issue of type technical with urgency normal.,Anita Reddy,roaming pack,technical,normal,False,150.0
+T0074,True,1,,The customer reports an issue of type technical with urgency normal.,,SIM,technical,normal,False,
+T0075,True,1,,The customer reports an issue of type billing with urgency urgent.,,,billing,urgent,False,250.0
+T0076,True,2,,The customer reports an issue of type technical with urgency normal.,,router,technical,normal,False,
+T0077,True,1,,The customer reports an issue of type other with urgency low.,,,other,low,False,
+T0078,True,1,,The customer reports an issue of type billing with urgency urgent.,,,billing,urgent,False,650.0
+T0079,True,1,,The customer reports an issue of type cancellation with urgency normal.,Deepak Iyer,fibre,cancellation,normal,False,
+T0080,True,1,,The customer reports an issue of type technical with urgency normal.,Imran Mehta,SIM,technical,normal,False,
+T0081,True,1,,The customer reports an issue of type billing with urgency urgent.,,,billing,urgent,True,700.0
+T0082,True,1,,The customer reports an issue of type technical with urgency urgent.,Deepak Iyer,router,technical,urgent,False,
+T0083,True,2,,The customer reports an issue of type other with urgency low.,,,other,low,False,
+T0084,True,1,,The customer reports an issue of type technical with urgency normal.,,router,technical,normal,False,
+T0085,True,1,,The customer reports an issue of type technical with urgency urgent.,Manoj Mehta,router,technical,urgent,False,
+T0086,True,1,,The customer reports an issue of type other with urgency low.,,,other,low,False,
+T0087,True,1,,The customer reports an issue of type technical with urgency normal.,Deepak Gupta,router,technical,normal,False,
+T0088,True,1,,The customer reports an issue of type technical with urgency normal.,,router,technical,normal,False,
+T0089,True,1,,The customer reports an issue of type other with urgency low.,Anita Sharma,,other,low,False,
+T0090,True,2,,The customer reports an issue of type billing with urgency urgent.,,,billing,urgent,False,150.0
+T0091,True,1,,The customer reports an issue of type other with urgency low.,,,other,low,False,
+T0092,True,1,,The customer reports an issue of type other with urgency low.,Ravi Singh,,other,low,False,
+T0093,True,2,,The customer reports an issue of type technical with urgency normal.,Karan Gupta,SIM,technical,normal,False,
+T0094,True,1,,The customer reports an issue of type technical with urgency normal.,Manoj Nair,SIM,technical,normal,False,
+T0095,False,3,Response is not valid JSON,,,,,,,
+T0096,True,1,,The customer reports an issue of type billing with urgency urgent.,,,billing,urgent,True,650.0
+T0097,True,1,,The customer reports an issue of type technical with urgency normal.,,router,technical,normal,False,
+T0098,True,2,,The customer reports an issue of type technical with urgency normal.,,SIM,technical,normal,False,
+T0099,True,2,,The customer reports an issue of type technical with urgency normal.,Farhan Nair,roaming pack,technical,normal,False,
+T0100,True,1,,The customer reports an issue of type other with urgency normal.,,,other,normal,False,
+T0101,True,1,,The customer reports an issue of type other with urgency normal.,Sneha Sharma,,other,normal,False,
+T0102,True,1,,The customer reports an issue of type other with urgency low.,Sneha Khan,,other,low,False,
+T0103,True,2,,The customer reports an issue of type billing with urgency normal.,Sanjay Mehta,,billing,normal,True,950.0
+T0104,True,1,,The customer reports an issue of type technical with urgency normal.,Karan Khan,SIM,technical,normal,False,
+T0105,True,1,,The customer reports an issue of type billing with urgency normal.,,,billing,normal,True,600.0
+T0106,True,1,,The customer reports an issue of type billing with urgency urgent.,,,billing,urgent,True,600.0
+T0107,True,2,,The customer reports an issue of type technical with urgency normal.,,router,technical,normal,False,
+T0108,True,1,,The customer reports an issue of type technical with urgency normal.,,SIM,technical,normal,False,
+T0109,True,1,,The customer reports an issue of type billing with urgency normal.,,,billing,normal,True,350.0
+T0110,True,1,,The customer reports an issue of type technical with urgency normal.,Neha Singh,router,technical,normal,False,
+T0111,True,1,,The customer reports an issue of type other with urgency low.,Sneha Joshi,,other,low,False,
+T0112,True,1,,The customer reports an issue of type billing with urgency urgent.,,,billing,urgent,True,450.0
+T0113,True,2,,The customer reports an issue of type technical with urgency normal.,Anita Patel,SIM,technical,normal,False,
+T0114,True,1,,The customer reports an issue of type cancellation with urgency normal.,,fibre,cancellation,normal,False,
+T0115,True,1,,The customer reports an issue of type technical with urgency normal.,Ravi Reddy,SIM,technical,normal,False,
+T0116,True,1,,The customer reports an issue of type billing with urgency normal.,,,billing,normal,True,400.0
+T0117,True,1,,The customer reports an issue of type cancellation with urgency normal.,Imran Khan,,cancellation,normal,False,
+T0118,True,1,,The customer reports an issue of type technical with urgency normal.,Farhan Reddy,roaming pack,technical,normal,False,950.0
+T0119,True,1,,The customer reports an issue of type billing with urgency normal.,,,billing,normal,True,100.0
+T0120,True,1,,The customer reports an issue of type billing with urgency urgent.,Karan Sharma,,billing,urgent,False,250.0
+T0121,True,1,,The customer reports an issue of type technical with urgency urgent.,Vikram Gupta,router,technical,urgent,False,
+T0122,True,2,,The customer reports an issue of type technical with urgency normal.,Imran Das,router,technical,normal,False,
+T0123,True,2,,The customer reports an issue of type billing with urgency urgent.,,,billing,urgent,True,700.0
+T0124,True,2,,The customer reports an issue of type billing with urgency urgent.,Meera Khan,,billing,urgent,False,500.0
+T0125,True,1,,The customer reports an issue of type billing with urgency urgent.,,,billing,urgent,False,200.0
+T0126,True,1,,The customer reports an issue of type billing with urgency normal.,Meera Khan,,billing,normal,True,500.0
+T0127,True,2,,The customer reports an issue of type billing with urgency normal.,,,billing,normal,True,600.0
+T0128,True,1,,The customer reports an issue of type billing with urgency normal.,Deepak Joshi,,billing,normal,True,600.0
+T0129,True,1,,The customer reports an issue of type technical with urgency urgent.,Rahul Nair,router,technical,urgent,False,
+T0130,True,1,,The customer reports an issue of type technical with urgency urgent.,Farhan Patel,router,technical,urgent,False,
+T0131,True,1,,The customer reports an issue of type billing with urgency urgent.,,,billing,urgent,True,750.0
+T0132,True,1,,The customer reports an issue of type technical with urgency normal.,Sanjay Reddy,SIM,technical,normal,False,
+T0133,True,2,,The customer reports an issue of type billing with urgency urgent.,Kavya Patel,,billing,urgent,False,600.0
+T0134,True,1,,The customer reports an issue of type billing with urgency normal.,Neha Iyer,,billing,normal,True,700.0
+T0135,True,1,,The customer reports an issue of type technical with urgency urgent.,Meera Sharma,router,technical,urgent,False,
+T0136,False,3,Response is not valid JSON,,,,,,,
+T0137,True,1,,The customer reports an issue of type billing with urgency urgent.,Sneha Patel,,billing,urgent,False,300.0
+T0138,True,1,,The customer reports an issue of type cancellation with urgency normal.,Sanjay Iyer,,cancellation,normal,False,
+T0139,True,1,,The customer reports an issue of type technical with urgency normal.,,router,technical,normal,False,
+T0140,True,1,,The customer reports an issue of type technical with urgency urgent.,Kavya Iyer,router,technical,urgent,False,
+T0141,True,2,,The customer reports an issue of type billing with urgency urgent.,,,billing,urgent,True,150.0
+T0142,True,1,,The customer reports an issue of type technical with urgency normal.,,router,technical,normal,False,
+T0143,True,2,,The customer reports an issue of type technical with urgency normal.,,router,technical,normal,False,
+T0144,True,1,,The customer reports an issue of type billing with urgency urgent.,Sanjay Rao,,billing,urgent,False,200.0
+T0145,True,2,,The customer reports an issue of type cancellation with urgency normal.,,,cancellation,normal,False,
+T0146,True,1,,The customer reports an issue of type billing with urgency urgent.,,,billing,urgent,True,850.0
+T0147,True,1,,The customer reports an issue of type technical with urgency normal.,,SIM,technical,normal,False,
+T0148,True,1,,The customer reports an issue of type technical with urgency normal.,Karan Das,roaming pack,technical,normal,False,200.0
+T0149,True,1,,The customer reports an issue of type other with urgency low.,,,other,low,False,
+T0150,True,1,,The customer reports an issue of type billing with urgency normal.,Rahul Mehta,,billing,normal,True,450.0
+T0151,True,1,,The customer reports an issue of type billing with urgency normal.,,,billing,normal,True,1000.0
+T0152,True,1,,The customer reports an issue of type other with urgency low.,Farhan Rao,,other,low,False,
+T0153,True,2,,The customer reports an issue of type technical with urgency normal.,,router,technical,normal,False,
+T0154,True,1,,The customer reports an issue of type technical with urgency normal.,Ravi Khan,SIM,technical,normal,False,
+T0155,True,1,,The customer reports an issue of type other with urgency low.,Rahul Das,,other,low,False,
+T0157,True,1,,The customer reports an issue of type other with urgency low.,Pooja Singh,,other,low,False,
+T0158,True,2,,The customer reports an issue of type billing with urgency urgent.,Ritu Mehta,,billing,urgent,True,900.0
+T0159,True,1,,The customer reports an issue of type billing with urgency urgent.,Pooja Sharma,,billing,urgent,True,300.0
+T0160,True,1,,The customer reports an issue of type technical with urgency urgent.,,router,technical,urgent,False,
+T0161,True,1,,The customer reports an issue of type technical with urgency normal.,Anita Iyer,router,technical,normal,False,
+T0162,True,1,,The customer reports an issue of type billing with urgency normal.,,,billing,normal,True,650.0
+T0163,True,2,,The customer reports an issue of type technical with urgency urgent.,Deepak Rao,router,technical,urgent,False,
+T0164,True,1,,The customer reports an issue of type billing with urgency urgent.,Sneha Singh,,billing,urgent,False,500.0
+T0165,True,1,,The customer reports an issue of type technical with urgency urgent.,,router,technical,urgent,False,
+T0166,True,1,,The customer reports an issue of type cancellation with urgency normal.,Meera Patel,fibre,cancellation,normal,False,
+T0167,True,1,,The customer reports an issue of type technical with urgency urgent.,Ravi Iyer,router,technical,urgent,False,
+T0168,True,2,,The customer reports an issue of type billing with urgency urgent.,,,billing,urgent,True,550.0
+T0169,True,1,,The customer reports an issue of type technical with urgency normal.,Pooja Mehta,SIM,technical,normal,False,
+T0170,True,1,,The customer reports an issue of type technical with urgency urgent.,Asha Gupta,router,technical,urgent,False,
+T0171,True,1,,The customer reports an issue of type technical with urgency normal.,,SIM,technical,normal,False,
+T0172,True,1,,The customer reports an issue of type cancellation with urgency normal.,Ritu Gupta,,cancellation,normal,False,
+T0173,True,2,,The customer reports an issue of type other with urgency low.,Anita Singh,,other,low,False,
+T0174,True,1,,The customer reports an issue of type technical with urgency normal.,Anita Patel,SIM,technical,normal,False,
+T0175,True,2,,The customer reports an issue of type technical with urgency urgent.,,router,technical,urgent,False,
+T0176,True,1,,The customer reports an issue of type billing with urgency normal.,,,billing,normal,True,400.0
+T0177,False,3,Response is not valid JSON,,,,,,,
+T0178,True,1,,The customer reports an issue of type technical with urgency urgent.,Kavya Rao,router,technical,urgent,False,
+T0179,True,1,,The customer reports an issue of type technical with urgency normal.,,roaming pack,technical,normal,False,
+T0180,True,1,,The customer reports an issue of type cancellation with urgency normal.,,,cancellation,normal,False,
+T0181,True,1,,The customer reports an issue of type technical with urgency normal.,,SIM,technical,normal,False,
+T0182,True,1,,The customer reports an issue of type technical with urgency normal.,Meera Iyer,SIM,technical,normal,False,
+T0183,True,2,,The customer reports an issue of type other with urgency low.,,,other,low,False,
+T0184,True,1,,The customer reports an issue of type other with urgency low.,Ravi Patel,,other,low,False,
+T0185,True,2,,The customer reports an issue of type technical with urgency normal.,Karan Reddy,SIM,technical,normal,False,
+T0186,True,1,,The customer reports an issue of type technical with urgency normal.,Manoj Patel,roaming pack,technical,normal,False,
+T0187,True,1,,The customer reports an issue of type other with urgency normal.,Farhan Nair,,other,normal,False,
+T0188,True,1,,The customer reports an issue of type billing with urgency normal.,Divya Khan,,billing,normal,True,900.0
+T0189,True,1,,The customer reports an issue of type technical with urgency normal.,,router,technical,normal,False,
+T0190,True,1,,The customer reports an issue of type other with urgency normal.,Ravi Patel,,other,normal,False,
+T0191,True,2,,The customer reports an issue of type billing with urgency normal.,Vikram Joshi,,billing,normal,True,750.0
+T0192,True,2,,The customer reports an issue of type other with urgency normal.,,,other,normal,False,
+T0193,True,2,,The customer reports an issue of type cancellation with urgency normal.,,,cancellation,normal,False,
+T0194,True,1,,The customer reports an issue of type other with urgency low.,Imran Singh,,other,low,False,
+T0195,True,1,,The customer reports an issue of type technical with urgency normal.,Asha Sharma,roaming pack,technical,normal,False,
+T0196,True,1,,The customer reports an issue of type other with urgency low.,,,other,low,False,
+T0197,True,1,,The customer reports an issue of type technical with urgency normal.,,roaming pack,technical,normal,False,
+T0198,True,1,,The customer reports an issue of type billing with urgency urgent.,Sanjay Patel,,billing,urgent,True,300.0
+T0199,True,1,,The customer reports an issue of type billing with urgency urgent.,Farhan Mehta,,billing,urgent,True,850.0
+T0200,True,1,,The customer reports an issue of type technical with urgency normal.,Arjun Rao,roaming pack,technical,normal,False,700.0
+T0201,True,1,,The customer reports an issue of type technical with urgency normal.,,SIM,technical,normal,False,
+T0202,True,1,,The customer reports an issue of type technical with urgency normal.,,SIM,technical,normal,False,
+T0203,True,2,,The customer reports an issue of type technical with urgency normal.,,router,technical,normal,False,
+T0204,True,1,,The customer reports an issue of type billing with urgency normal.,,,billing,normal,True,700.0
+T0205,True,1,,The customer reports an issue of type cancellation with urgency normal.,Sneha Patel,,cancellation,normal,False,
+T0206,True,1,,The customer reports an issue of type other with urgency low.,Karan Reddy,,other,low,False,
+T0207,True,1,,The customer reports an issue of type technical with urgency normal.,Neha Gupta,roaming pack,technical,normal,False,
+T0208,True,1,,The customer reports an issue of type billing with urgency urgent.,Sneha Khan,,billing,urgent,False,450.0
+T0209,True,2,,The customer reports an issue of type billing with urgency urgent.,,,billing,urgent,False,400.0
+T0210,True,1,,The customer reports an issue of type technical with urgency urgent.,Meera Gupta,roaming pack,technical,urgent,False,550.0
+T0211,True,1,,The customer reports an issue of type cancellation with urgency normal.,,,cancellation,normal,False,
+T0212,True,1,,The customer reports an issue of type other with urgency low.,Karan Nair,,other,low,False,
+T0213,True,2,,The customer reports an issue of type technical with urgency normal.,,router,technical,normal,False,
+T0214,True,2,,The customer reports an issue of type billing with urgency normal.,,,billing,normal,True,800.0
+T0215,True,1,,The customer reports an issue of type billing with urgency urgent.,,,billing,urgent,False,650.0
+T0216,True,1,,The customer reports an issue of type cancellation with urgency normal.,,,cancellation,normal,False,
+T0217,True,1,,The customer reports an issue of type billing with urgency urgent.,Deepak Das,,billing,urgent,False,700.0
+T0219,True,1,,The customer reports an issue of type technical with urgency normal.,,router,technical,normal,False,
+T0220,True,1,,The customer reports an issue of type billing with urgency urgent.,,,billing,urgent,False,100.0
+T0221,True,1,,The customer reports an issue of type other with urgency normal.,,,other,normal,False,
+T0222,True,1,,The customer reports an issue of type other with urgency low.,Farhan Reddy,,other,low,False,
+T0223,True,2,,The customer reports an issue of type technical with urgency urgent.,,router,technical,urgent,False,
+T0224,True,1,,The customer reports an issue of type billing with urgency normal.,,,billing,normal,True,800.0
+T0225,True,1,,The customer reports an issue of type technical with urgency normal.,Imran Nair,SIM,technical,normal,False,
+T0226,True,2,,The customer reports an issue of type technical with urgency normal.,,SIM,technical,normal,False,
+T0227,True,1,,The customer reports an issue of type billing with urgency urgent.,Asha Gupta,,billing,urgent,False,250.0
+T0228,True,1,,The customer reports an issue of type billing with urgency urgent.,Priya Das,,billing,urgent,False,500.0
+T0229,True,1,,The customer reports an issue of type other with urgency low.,Meera Das,,other,low,False,
+T0230,True,1,,The customer reports an issue of type technical with urgency normal.,Arjun Nair,router,technical,normal,False,
+T0231,True,1,,The customer reports an issue of type billing with urgency urgent.,Kavya Singh,,billing,urgent,False,650.0
+T0232,True,1,,The customer reports an issue of type other with urgency low.,,,other,low,False,
+T0233,True,2,,The customer reports an issue of type technical with urgency normal.,,SIM,technical,normal,False,
+T0234,True,1,,The customer reports an issue of type billing with urgency urgent.,Priya Singh,,billing,urgent,True,700.0
+T0235,True,1,,The customer reports an issue of type billing with urgency urgent.,Neha Sharma,,billing,urgent,True,300.0
+T0236,True,1,,The customer reports an issue of type other with urgency low.,,,other,low,False,
+T0237,True,2,,The customer reports an issue of type technical with urgency urgent.,Deepak Gupta,roaming pack,technical,urgent,False,150.0
+T0238,True,1,,The customer reports an issue of type technical with urgency normal.,,router,technical,normal,False,
+T0239,True,1,,The customer reports an issue of type technical with urgency normal.,Priya Iyer,router,technical,normal,False,
+T0240,True,1,,The customer reports an issue of type technical with urgency normal.,Priya Rao,SIM,technical,normal,False,
+T0241,True,1,,The customer reports an issue of type technical with urgency urgent.,Farhan Rao,router,technical,urgent,False,
+T0242,True,1,,The customer reports an issue of type billing with urgency urgent.,,,billing,urgent,True,850.0
+T0243,True,2,,The customer reports an issue of type technical with urgency urgent.,Neha Mehta,router,technical,urgent,False,
+T0244,True,1,,The customer reports an issue of type technical with urgency normal.,Asha Patel,router,technical,normal,False,
+T0245,True,1,,The customer reports an issue of type billing with urgency urgent.,Manoj Joshi,,billing,urgent,True,350.0
+T0246,True,1,,The customer reports an issue of type billing with urgency urgent.,Imran Nair,,billing,urgent,False,900.0
+T0247,True,1,,The customer reports an issue of type other with urgency low.,Neha Khan,,other,low,False,
+T0248,True,1,,The customer reports an issue of type other with urgency normal.,Asha Sharma,,other,normal,False,
+T0249,True,1,,The customer reports an issue of type billing with urgency urgent.,Divya Gupta,,billing,urgent,False,350.0
+T0250,True,1,,The customer reports an issue of type technical with urgency urgent.,,roaming pack,technical,urgent,False,800.0
+T0251,True,1,,The customer reports an issue of type technical with urgency normal.,,router,technical,normal,False,
+T0252,True,1,,The customer reports an issue of type billing with urgency normal.,Ritu Singh,,billing,normal,True,600.0
+T0253,True,2,,The customer reports an issue of type technical with urgency urgent.,Kavya Rao,router,technical,urgent,False,
+T0254,True,1,,The customer reports an issue of type other with urgency low.,Ravi Das,,other,low,False,
+T0255,True,1,,The customer reports an issue of type technical with urgency normal.,,SIM,technical,normal,False,
+T0256,True,1,,The customer reports an issue of type billing with urgency urgent.,Arjun Gupta,,billing,urgent,False,350.0
+T0257,True,1,,The customer reports an issue of type technical with urgency normal.,,router,technical,normal,False,
+T0258,True,1,,The customer reports an issue of type technical with urgency urgent.,Asha Das,router,technical,urgent,False,
+T0259,False,3,Response is not valid JSON,,,,,,,
+T0260,True,2,,The customer reports an issue of type technical with urgency normal.,Deepak Iyer,SIM,technical,normal,False,
+T0261,True,1,,The customer reports an issue of type other with urgency normal.,Neha Gupta,,other,normal,False,
+T0262,True,1,,The customer reports an issue of type other with urgency low.,Kavya Mehta,,other,low,False,
+T0263,True,2,,The customer reports an issue of type other with urgency normal.,,,other,normal,False,
+T0264,True,1,,The customer reports an issue of type billing with urgency normal.,Manoj Nair,,billing,normal,True,350.0
+T0265,True,1,,The customer reports an issue of type technical with urgency urgent.,Rahul Khan,router,technical,urgent,False,
+T0266,True,1,,The customer reports an issue of type other with urgency normal.,Ravi Sharma,,other,normal,False,
+T0267,True,1,,The customer reports an issue of type other with urgency low.,Asha Sharma,,other,low,False,
+T0268,True,1,,The customer reports an issue of type technical with urgency normal.,Kavya Patel,roaming pack,technical,normal,False,700.0
+T0269,True,1,,The customer reports an issue of type technical with urgency urgent.,Anita Khan,roaming pack,technical,urgent,False,850.0
+T0270,True,1,,The customer reports an issue of type billing with urgency urgent.,Farhan Sharma,,billing,urgent,True,700.0
+T0271,True,1,,The customer reports an issue of type other with urgency low.,Sneha Das,,other,low,False,
+T0272,True,2,,The customer reports an issue of type billing with urgency normal.,,,billing,normal,True,900.0
+T0273,True,2,,The customer reports an issue of type other with urgency low.,,,other,low,False,
+T0274,True,1,,The customer reports an issue of type other with urgency low.,Pooja Gupta,,other,low,False,
+T0275,True,1,,The customer reports an issue of type technical with urgency normal.,,SIM,technical,normal,False,
+T0276,True,1,,The customer reports an issue of type other with urgency low.,Imran Mehta,,other,low,False,
+T0277,True,2,,The customer reports an issue of type technical with urgency normal.,Deepak Mehta,router,technical,normal,False,
+T0278,True,1,,The customer reports an issue of type other with urgency low.,Imran Iyer,,other,low,False,
+T0279,True,1,,The customer reports an issue of type cancellation with urgency normal.,Farhan Joshi,,cancellation,normal,False,
+T0280,True,1,,The customer reports an issue of type billing with urgency urgent.,Meera Rao,,billing,urgent,True,350.0
+T0281,True,1,,The customer reports an issue of type billing with urgency urgent.,Sanjay Nair,,billing,urgent,True,1000.0
+T0282,True,1,,The customer reports an issue of type other with urgency low.,Neha Sharma,,other,low,False,
+T0283,True,2,,The customer reports an issue of type billing with urgency urgent.,Manoj Joshi,,billing,urgent,True,200.0
+T0284,True,1,,The customer reports an issue of type billing with urgency normal.,,,billing,normal,True,850.0
+T0285,True,1,,The customer reports an issue of type technical with urgency normal.,,router,technical,normal,False,
+T0286,True,1,,The customer reports an issue of type technical with urgency normal.,,roaming pack,technical,normal,False,400.0
+T0287,True,1,,The customer reports an issue of type billing with urgency urgent.,,,billing,urgent,False,650.0
+T0288,True,1,,The customer reports an issue of type billing with urgency urgent.,Meera Nair,,billing,urgent,True,450.0
+T0289,True,1,,The customer reports an issue of type cancellation with urgency normal.,Vikram Iyer,,cancellation,normal,False,
+T0290,True,1,,The customer reports an issue of type technical with urgency normal.,Sneha Khan,router,technical,normal,False,
+T0291,True,1,,The customer reports an issue of type technical with urgency normal.,Imran Reddy,SIM,technical,normal,False,
+T0292,True,1,,The customer reports an issue of type technical with urgency urgent.,Manoj Mehta,roaming pack,technical,urgent,False,650.0
+T0293,True,2,,The customer reports an issue of type technical with urgency normal.,Manoj Reddy,router,technical,normal,False,
+T0294,True,2,,The customer reports an issue of type billing with urgency urgent.,,,billing,urgent,True,650.0
+T0295,True,1,,The customer reports an issue of type other with urgency low.,Farhan Reddy,,other,low,False,
+T0296,True,1,,The customer reports an issue of type technical with urgency normal.,Arjun Gupta,SIM,technical,normal,False,
+T0297,True,1,,The customer reports an issue of type cancellation with urgency normal.,Sanjay Patel,fibre,cancellation,normal,False,
+T0298,True,1,,The customer reports an issue of type technical with urgency normal.,Meera Joshi,roaming pack,technical,normal,False,850.0
+T0299,True,1,,The customer reports an issue of type billing with urgency normal.,Meera Joshi,,billing,normal,True,600.0
+T0300,False,3,Response is not valid JSON,,,,,,,
+T0301,True,2,,The customer reports an issue of type billing with urgency urgent.,,,billing,urgent,True,200.0
+T0302,True,1,,The customer reports an issue of type other with urgency low.,Manoj Khan,,other,low,False,
